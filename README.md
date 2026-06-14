@@ -13,7 +13,7 @@ Go SDK equivalent for the RFQ v2 Rust SDK.
 ## Install
 
 ```bash
-go get go-sdk
+go get https://github.com/gaziz86/jup-rfq-v2_go-sdk
 ```
 
 ## Quick Start
